@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <defs>
+    <path id="topArc" d="M 48,158 A 114,114 0 0,1 272,158" />
+  </defs>
+  <circle cx="160" cy="160" r="154" fill="#ffffff" />
+  <circle cx="160" cy="176" r="102" fill="none" stroke="#91c5ea" stroke-width="2.5" />
+  <text fill="#292884" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" letter-spacing="1.5">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">MASS DRUGS SUPPLIER</textPath>
+  </text>
+  <!-- Sky blue heart -->
+  <path d="M160 154 C156 144, 141 144, 141 156 C141 167, 160 179, 160 179 C160 179, 179 167, 179 156 C179 144, 164 144, 160 154 Z" fill="#91c5ea" />
+  <!-- Cerulean blue dog silhouette -->
+  <path d="M90,104 C98,98 112,102 122,106 C131,109 138,116 140,124 C135,128 128,128 122,126 C119,134 123,147 128,162 C133,178 139,198 144,218 C154,225 168,231 182,226 C188,224 195,216 198,210 C197,219 187,232 174,237 C160,242 142,241 131,238 L92,238 C86,238 84,232 90,229 L102,226 C100,208 97,186 94,168 C82,163 66,154 57,145 C52,139 58,130 66,136 C75,143 85,150 93,152 C92,139 90,126 88,118 C83,115 82,108 90,104 Z" fill="#0d6fa6" />
+  <!-- Blush pink cat silhouette -->
+  <path d="M229,122 L236,109 L243,125 C251,129 256,138 254,148 C252,155 247,160 245,166 C251,180 256,198 252,216 C250,225 242,231 232,233 C244,234 256,232 264,227 C269,224 273,230 267,235 C256,242 235,244 218,240 L198,238 C193,238 193,232 199,230 C193,215 192,193 200,176 C206,164 214,154 214,143 C214,135 219,126 225,123 L227,111 Z" fill="#e5c0c9" stroke="#c89aa6" stroke-width="1.2" />
+</svg>
